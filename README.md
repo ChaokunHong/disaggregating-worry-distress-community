@@ -52,4 +52,4 @@ If you use this code, please cite the paper (full details on publication):
 
 ## Contact
 
-Chaokun Hong — chaokunhong@gmail.com
+Chaokun Hong — chaokun.hong@ndm.ox.ac.uk
